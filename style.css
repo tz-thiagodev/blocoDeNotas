@@ -1,0 +1,94 @@
+
+/* ===== GERAL ===== */
+* {
+    padding: 0px;
+    margin: 0px;
+}
+
+
+
+body {
+    background-color: #ffeed5;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: #643c00;
+}
+
+h1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    margin: 40px 0px;
+}
+
+/* ===== ESPACO DE ESCRITA ===== */
+
+#escritasDasNotas {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#conteudo-escritasDasNotas h2{
+    margin-bottom: 20px;
+    font-weight: 100;
+}
+
+#conteudo-escritasDasNotas input{
+    height: 0.1em;
+    width: 170px;
+
+    padding: 20px;
+
+    border-radius: 15px;
+    border: solid rgb(202, 177, 148) 1px;
+}
+
+#conteudo-escritasDasNotas button{
+    padding: 13px;
+
+    border-radius: 15px;
+    border: solid rgb(202, 177, 148) 1px;
+}
+
+/* ===== NOTAS SALVAS ===== */
+
+#espacoNotasSalvas {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#notasSalvas {
+    display: block;
+    justify-content: center;
+    align-items: center;
+
+}
+
+#conteudo-notasSalvas {
+    background-color: #643c00;
+    color: #ffeed5;
+    width: 500px;
+    margin: 20px;
+    border-radius: 25px;
+    box-shadow: rgb(161, 125, 81) 0px 0px 10px;
+}
+
+#conteudo-notasSalvas h3 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px 0px;
+    font-weight: 400;
+}
+
+#conteudo-notasSalvas p {
+    display: flex;
+    justify-content: left ;
+    align-items: center;
+    padding-bottom: 30px;
+    margin: 15px 20px;
+    font-weight: 400;
+}
+
